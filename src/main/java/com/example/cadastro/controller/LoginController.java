@@ -70,4 +70,8 @@ public class LoginController {
                 new Contato("Maria","maria@gmail.com","8888888888","253")
         );
     }
+
+    public void limpar(ActionEvent event){
+
+    }
 }

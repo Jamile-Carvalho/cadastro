@@ -29,6 +29,6 @@
       <TextField layoutX="202.0" layoutY="239.0" />
       <PasswordField fx:id="txtSenha" layoutX="202.0" layoutY="239.0" prefHeight="26.0" prefWidth="302.0" />
       <Button fx:id="txtBtnEntrar" layoutX="213.0" layoutY="320.0" mnemonicParsing="false" onAction="#entrar" style="-fx-background-color: white;" text="Entrar" textFill="#c11010" />
-      <Button fx:id="txtBtnLimpar" layoutX="447.0" layoutY="320.0" mnemonicParsing="false" style="-fx-background-color: red;" text="Limpar" />
+      <Button fx:id="txtBtnLimpar" layoutX="447.0" layoutY="320.0" mnemonicParsing="false" onAction="#limpar" style="-fx-background-color: red;" text="Limpar" />
    </children>
 </AnchorPane>

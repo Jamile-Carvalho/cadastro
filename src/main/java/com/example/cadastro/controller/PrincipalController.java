@@ -27,11 +27,11 @@ public class PrincipalController {
     private TextField txtTelefone;
 
     @FXML
-    private Label lblUsuario;
+    private Label lblDadosPessoais;
 
 
     public void receberDados(Contato contato){
-        lblUsuario.setText("Seja Bem-Vindo(a)" +contato.getNome());
+        lblDadosPessoais.setText("Seja Bem-Vindo(a)" +contato.getNome());
 
     }
 

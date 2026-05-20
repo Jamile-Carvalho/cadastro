@@ -7,39 +7,18 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
-<AnchorPane fx:id="lblUsuario" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: lightpink;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cadastro.controller.PrincipalController">
-   <children>
-      <TextField fx:id="txtEmail" layoutX="66.0" layoutY="169.0" />
-      <TextField fx:id="txtNome" layoutX="67.0" layoutY="102.0" />
-      <TextField fx:id="txtTelefone" layoutX="306.0" layoutY="101.0" />
-      <PasswordField fx:id="txtSenha" layoutX="309.0" layoutY="170.0" />
-      <Label layoutX="67.0" layoutY="65.0" text="Nome">
-         <font>
-            <Font size="18.0" />
-         </font>
-      </Label>
-      <Label layoutX="65.0" layoutY="135.0" text="Email">
-         <font>
-            <Font size="18.0" />
-         </font>
-      </Label>
-      <Label layoutX="297.0" layoutY="63.0" text="Telefone">
-         <font>
-            <Font size="18.0" />
-         </font>
-      </Label>
-      <Label layoutX="308.0" layoutY="133.0" text="Senha">
-         <font>
-            <Font size="18.0" />
-         </font>
-      </Label>
-      <Button fx:id="btnSalvar" layoutX="178.0" layoutY="215.0" mnemonicParsing="false" style="-fx-background-color: lightblue;" text="Salvar" textFill="#2d2e2e" />
-      <Button fx:id="btnLimpar" layoutX="303.0" layoutY="214.0" mnemonicParsing="false" style="-fx-background-color: lightblue;" text="Limpar" />
-      <Label fx:id="lblUsuario" layoutX="214.0" layoutY="9.0" text="Dados Pessoais">
-         <font>
-            <Font size="18.0" />
-         </font>
-      </Label>
-   </children>
+<AnchorPane fx:id="lblUsuario" fx:controller="com.example.cadastro.controller.PrincipalController" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: Lightpink;" xmlns="http://microsoft.com" xmlns:fx="http://microsoft.com">
+    <children>
+        <TextField fx:id="txtEmail" layoutX="66.0" layoutY="169.0" />
+        <TextField fx:id="txtNome" layoutX="67.0" layoutY="102.0" />
+        <TextField fx:id="txtTelefone" layoutX="306.0" layoutY="101.0" />
+        <PasswordField fx:id="txtSenha" layoutX="309.0" layoutY="178.0" />
+        <Label layoutX="67.0" layoutY="65.0" text="Nome"><font><Font size="18.0" /></font></Label>
+        <Label layoutX="65.0" layoutY="135.0" text="Email"><font><Font size="18.0" /></font></Label>
+        <Label layoutX="297.0" layoutY="63.0" text="Telefone"><font><Font size="18.0" /></font></Label>
+        <Label layoutX="308.0" layoutY="133.0" text="Senha"><font><Font size="18.0" /></font></Label>
+        <Button fx:id="btnSalvar" layoutX="178.0" layoutY="215.0" mnemonicParsing="false" text="Salvar" />
+        <Button fx:id="btnLimpar" layoutX="303.0" layoutY="214.0" mnemonicParsing="false" text="Limpar" />
+        <Label fx:id="lblDadosPessoais" layoutX="214.0" layoutY="9.0" text="Dados Pessoais"><font><Font size="18.0" /></font></Label>
+    </children>
 </AnchorPane>
